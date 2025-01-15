@@ -24,3 +24,14 @@
 
 # Deliverable 9:
 [VYOS Config](https://github.com/samvaudo/SEC350_TechJournal/wiki/VYOS-Config)
+
+# Deliverable 10:
+Syslog Sever: 
+* Enable port 514 on tcp/udp
+* Uncomment IM modules in rsyslog.conf
+* restart rsyslog
+
+Syslog Client:
+* In /etc/rsyslog.d, create a .conf file with `user.notice @<server address>`
+* restart rsyslog
+
