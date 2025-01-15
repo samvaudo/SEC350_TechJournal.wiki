@@ -23,3 +23,4 @@
 ![image](https://github.com/user-attachments/assets/2c2b70b4-ecbb-44cc-9d7a-6f9b4eb11694)
 
 # Deliverable 9:
+[VYOS Config](https://github.com/samvaudo/SEC350_TechJournal/wiki/VYOS-Config)
