@@ -18,3 +18,11 @@ Ubunutu:
 * `sudo systemctl restart rsyslog`
 
 Time should be set to high precision
+
+Rocky Linux:
+* `sudo nano /etc/rsyslog.conf`
+*  Comment out the ling containing `RSYSLOG_TraditionalFileFormat`
+* Save
+* `sudo systemctl restart rsyslog`
+
+Time should be set to high precision
