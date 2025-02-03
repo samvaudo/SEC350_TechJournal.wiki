@@ -10,3 +10,10 @@
 ## Deliverable 4
 
 ## Deliverable 5
+
+How to reset vyos password:
+
+* `configure`
+* `set system login user <username> authentication plaintext-password <new_password>`
+* `commit`
+* `save`
