@@ -8,6 +8,7 @@
 ![image](https://github.com/user-attachments/assets/e99d11a2-ae14-48da-a750-f833ee82cdfa)
 
 ## Deliverable 4
+![image](https://github.com/user-attachments/assets/6679d865-4c82-4ef5-978e-d9eaab5f37e0)
 
 ## Deliverable 5
 
@@ -17,3 +18,9 @@ How to reset vyos password:
 * `set system login user <username> authentication plaintext-password <new_password>`
 * `commit`
 * `save`
+
+How to log authpriv messages on linux systems
+
+* Go to `/etc/rsyslog.d/`
+* There should be a `.conf` file there. add the following
+    * `authpriv.* <destination, whether that be a local file or another system>
