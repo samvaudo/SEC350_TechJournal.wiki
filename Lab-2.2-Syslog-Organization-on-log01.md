@@ -24,3 +24,10 @@ How to log authpriv messages on linux systems
 * Go to `/etc/rsyslog.d/`
 * There should be a `.conf` file there. add the following
     * `authpriv.* <destination, whether that be a local file or another system>
+
+How to forward authentication events from a vyos system to a remote rsyslog server
+
+* `configure`
+* `set system syslog host <host IP> facility authpriv level info`
+* `commit`
+* `save`
