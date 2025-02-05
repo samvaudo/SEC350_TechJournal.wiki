@@ -1,6 +1,5 @@
 ## Networking image
-![Networking image](https://github.com/user-attachments/assets/54a657a9-f1c8-4cb4-b2f0-7cf57393a8b1)
-
+![SEC350 Networking](https://github.com/user-attachments/assets/68fddacf-7379-46d1-8f15-ff2a49610e1e)
 
 ## fw01,edge01
 * WAN/24: 10.0.17.145
