@@ -7,3 +7,7 @@ Welcome to the SEC350_TechJournal!
 ## Week 2
 * [Lab 2.1 ‐ Standardizing on Timezone](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-2.1-%E2%80%90-Standardizing-on-Timezone)
 * [Lab 2.2 Syslog Organization on log01](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-2.2-Syslog-Organization-on-log01)
+
+## Week 3
+* [Lab 3.1 ‐ Segmentation](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-3.1-%E2%80%90-Segmentation)
+* [Lab 3.2 ‐ Wazuh](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-3.2-%E2%80%90-Wazuh)
