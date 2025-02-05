@@ -1,3 +1,7 @@
+## Networking image
+![Networking image](https://github.com/user-attachments/assets/54a657a9-f1c8-4cb4-b2f0-7cf57393a8b1)
+
+
 ## fw01,edge01
 * WAN/24: 10.0.17.145
 * DMZ/29: 172.16.50.2
