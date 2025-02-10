@@ -13,3 +13,4 @@ Welcome to the SEC350_TechJournal!
 ## Week 3
 * [Lab 3.1 ‐ Segmentation](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-3.1-%E2%80%90-Segmentation)
 * [Lab 3.2 ‐ Wazuh](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-3.2-%E2%80%90-Wazuh)
+* (SUPPLEMENTAL) [Wazuh Config](https://github.com/samvaudo/SEC350_TechJournal/wiki/Wazuh-Config)
