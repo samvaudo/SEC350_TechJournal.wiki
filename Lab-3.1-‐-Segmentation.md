@@ -11,4 +11,11 @@
 ![image](https://github.com/user-attachments/assets/05606682-c158-4810-b860-3e30369d425e)
 
 ## Deliverable 5
+![image](https://github.com/user-attachments/assets/65080313-2b5c-4742-8efd-1facc49b9f21)
+
+## Deliverable 6
+![image](https://github.com/user-attachments/assets/ef2d53f1-48c4-45e3-a3b6-559af5bd51e6)
+
+## Deliverable 7
+
 
