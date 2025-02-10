@@ -17,5 +17,5 @@
 ![image](https://github.com/user-attachments/assets/ef2d53f1-48c4-45e3-a3b6-559af5bd51e6)
 
 ## Deliverable 7
-
-
+* [fw01 config](https://github.com/samvaudo/SEC350_TechJournal/blob/main/fw01.config.week3.txt)
+* [fw-mgmt config](https://github.com/samvaudo/SEC350_TechJournal/blob/main/fw-mgmt.week3.txt)
