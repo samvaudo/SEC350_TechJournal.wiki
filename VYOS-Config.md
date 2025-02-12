@@ -51,7 +51,7 @@ To allow traffic in to a certain destination
 * `set firewall name <zone1-to-zone2> rule <rule #> destination port <dest. port>`
 * `set firewall name <zone1-to-zone2> rule <rule #> protocol tcp`
 
-To allow all traffic out of a network
+To allow all established traffic out of a network
 
 * `set firewall name <zone2-to-zone1> default-action drop`
 * `set firewall name <zone2-to-zone1> enable-default-log`
