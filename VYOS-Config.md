@@ -42,18 +42,24 @@ To set firewall names to zones
 
 _From now on, zone1 is referred to as the outer network, and zone2 is referred to as the inner network_
 
-To allow traffic in to a certain destination
+To set each action to drop the packet if not accepted
 * `set firewall name <zone1-to-zone2> default-action drop`
 * `set firewall name <zone1-to-zone2> enable-default-log`
+
+To allow traffic in to a certain destination
 * `set firewall name <zone1-to-zone2> rule <rule #> action accept`
-* `set firewall name <zone1-to-zone2> rule <rule #> description <description in quotes'
+* `set firewall name <zone1-to-zone2> rule <rule #> description <description in quotes>`
 * `set firewall name <zone1-to-zone2> rule <rule #> destination address <dest. IP>`
 * `set firewall name <zone1-to-zone2> rule <rule #> destination port <dest. port>`
 * `set firewall name <zone1-to-zone2> rule <rule #> protocol tcp`
 
-To allow all established traffic out of a network
+To allow traffic from a certain source
+* `set firewall name <zone1-to-zone2> rule <rule #> action accept`
+* `set firewall name <zone1-to-zone2> rule <rule #> description <description in quotes>`
+* `set firewall name <zone1-to-zone2> rule <rule #> source address <source. IP>`
+* `set firewall name <zone1-to-zone2> rule <rule #> source port <source. port>`
+* `set firewall name <zone1-to-zone2> rule <rule #> protocol tcp`
 
-* `set firewall name <zone2-to-zone1> default-action drop`
-* `set firewall name <zone2-to-zone1> enable-default-log`
+To allow all established traffic out of a network
 * `set firewall name <zone2-to-zone1> rule 1 action accept`
 * `set firewall name <zone2-to-zone1> rule 1 state established enable`
