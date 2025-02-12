@@ -24,3 +24,19 @@ To set DNS
 * `set service dns forwarding listen-address <port address>`
 * `set service dns forwarding allow-from <internal network>`
 * `set service dns forwarding system`
+
+
+
+## Firewall Config
+
+To set port names:
+* `set zone-policy zone <set name> interface <interface id>`
+
+To set firewall configs:
+* `set firewall name <zone1 to zone2> <actions> <args>`
+* Goes <action> <args> like a filesystem
+
+
+To set firewall names to zones
+* `set zone-policy zone <zone2> from <zone1> firewall name <firewall name>`
+
