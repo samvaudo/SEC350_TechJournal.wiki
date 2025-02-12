@@ -40,3 +40,11 @@ To set firewall configs:
 To set firewall names to zones
 * `set zone-policy zone <zone2> from <zone1> firewall name <firewall name>`
 
+To allow traffic in to a certain destination
+* `set firewall name <zone1-to-zone2> default-action drop`
+* `set firewall name <zone1-to-zone2> enable-default-log`
+* `set firewall name <zone1-to-zone2> rule <rule #> action accept`
+* `set firewall name <zone1-to-zone2> rule <rule #> description <description in quotes'
+* `set firewall name <zone1-to-zone2> rule <rule #> destination address <dest. IP>`
+* `set firewall name <zone1-to-zone2> rule <rule #> destination port <dest. port>`
+* `set firewall name <zone1-to-zone2> rule <rule #> protocol tcp`
