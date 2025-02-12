@@ -14,3 +14,6 @@ Welcome to the SEC350_TechJournal!
 * [Lab 3.1 ‐ Segmentation](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-3.1-%E2%80%90-Segmentation)
 * [Lab 3.2 ‐ Wazuh](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-3.2-%E2%80%90-Wazuh)
 * (SUPPLEMENTAL) [Wazuh Config](https://github.com/samvaudo/SEC350_TechJournal/wiki/Wazuh-Config)
+
+## Week 4
+* [Lab 4.1 Network Firewalls 1](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-4.1-Network-Firewalls-1)
