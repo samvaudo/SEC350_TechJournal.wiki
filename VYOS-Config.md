@@ -38,7 +38,7 @@ To set firewall configs:
 
 
 To set firewall names to zones
-* `set zone-policy zone <zone2> from <zone1> firewall name <firewall name>`
+* `set zone-policy zone <zone2> from <zone1> firewall name <zone1 to zone2>`
 
 _From now on, zone1 is referred to as the outer network, and zone2 is referred to as the inner network_
 
