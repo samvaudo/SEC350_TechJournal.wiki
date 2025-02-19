@@ -22,13 +22,20 @@
 ![image](https://github.com/user-attachments/assets/acf1ad96-45f3-488b-b48c-fa82a01feb1d)
 
 ## Deliverable 8
+![image](https://github.com/user-attachments/assets/c5683cc5-c3c7-4164-8e77-626e9d12a7cb)
 
 ## Deliverable 9
+![image](https://github.com/user-attachments/assets/42d75997-c3d1-46a8-a7a2-35b69670ae09)
 
 ## Deliverable 10
+![image](https://github.com/user-attachments/assets/8067e189-2cc1-4a1d-9571-348f57efcaf2)
 
 ## Deliverable 11
+![image](https://github.com/user-attachments/assets/9cdcf919-fdf1-43ce-9bf5-fdfc601f45a4)
 
 ## Deliverable 12
+![image](https://github.com/user-attachments/assets/23101103-f5a9-4628-a7f7-ae62be3e5424)
+
+![image](https://github.com/user-attachments/assets/1ed403f2-eb6e-4c64-a65f-10e1343a4b80)
 
 ## Deliverable 13
