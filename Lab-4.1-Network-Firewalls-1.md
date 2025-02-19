@@ -39,3 +39,4 @@
 ![image](https://github.com/user-attachments/assets/1ed403f2-eb6e-4c64-a65f-10e1343a4b80)
 
 ## Deliverable 13
+[Updated VYOS Config](https://github.com/samvaudo/SEC350_TechJournal/wiki/VYOS-Config)
