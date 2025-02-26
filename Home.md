@@ -17,3 +17,6 @@ Welcome to the SEC350_TechJournal!
 
 ## Week 4
 * [Lab 4.1 Network Firewalls 1](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-4.1-Network-Firewalls-1)
+
+## Week 5
+* [Lab 5.1 ‐ Wazuh WAF](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-5.1-%E2%80%90-Wazuh-WAF)
