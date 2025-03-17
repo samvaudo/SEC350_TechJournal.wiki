@@ -64,3 +64,6 @@ To allow traffic from a certain source
 To allow all established traffic out of a network
 * `set firewall name <zone2-to-zone1> rule 1 action accept`
 * `set firewall name <zone2-to-zone1> rule 1 state established enable`
+
+To export all firewall settings
+* `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
