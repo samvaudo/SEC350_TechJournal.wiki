@@ -12,5 +12,38 @@
 ## Deliverable 5
 
 ## Deliverable 6
+Port forwarding: 
+
+* `set nat destination rule <rule #> destination port 22`
+* `set nat destination rule <rule #> inbound-interface <WAN-port>`
+* `set nat destination rule <rule #> protocol tcp`
+* `set nat destination rule <rule #> translation address 172.16.50.4`
+* `set nat destination rule <rule #> translation port 22`
+
+Changes to FW01:
+
+```
+rule 11 {
+     action accept
+     description "Allow incoming SSH from mgmt01 to DMZ"
+     destination {
+         address 172.16.50.4
+         port 22
+     }
+     protocol tcp
+     source {
+         address 172.16.150.10
+     }
+```
+
+To create passwordless user on linux and access user
+
+1. Create user as normal 
+    i. `adduser`
+2. Create an rsa key
+    i. `sshkeygen -t rsa`
+3. Copy public key ID 
+    i. `ssh-copy-id -i <public key location> <user created>@<jumpserveraddr>
+4. SSH as normal
 
 ## Deliverable 7
