@@ -8,6 +8,7 @@
 ![image](https://github.com/user-attachments/assets/13ac3e94-a4c8-48e4-ace7-21ce2bc88a57)
 
 ## Deliverable 4
+![image](https://github.com/user-attachments/assets/b7dac68d-6819-4b65-b714-c6202660eba9)
 
 ## Deliverable 5
 
@@ -44,6 +45,11 @@ To create passwordless user on linux and access user
     i. `sshkeygen -t rsa`
 3. Copy public key ID 
     i. `ssh-copy-id -i <public key location> <user created>@<jumpserveraddr>
-4. SSH as normal
+4. SSH as normal (it will ask for the passcode for the key generated
+
+Agent adding:
+wazuh was already installed, so had to uninstall and reinstall
 
 ## Deliverable 7
+
+This lab took a very long time, as troubleshooting, such as getting the firewall rules to allow SSH from jump to mgmt01 took up most of the time processing during the lab. I reached out to the professor when I was genuinely stuck and could not progress.
