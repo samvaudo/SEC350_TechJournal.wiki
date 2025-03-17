@@ -57,8 +57,9 @@ To allow traffic from a certain source
 * `set firewall name <zone1-to-zone2> rule <rule #> action accept`
 * `set firewall name <zone1-to-zone2> rule <rule #> description <description in quotes>`
 * `set firewall name <zone1-to-zone2> rule <rule #> source address <source. IP>`
-* `set firewall name <zone1-to-zone2> rule <rule #> source port <source. port>`
 * `set firewall name <zone1-to-zone2> rule <rule #> protocol tcp`
+
+**Note:** Do not use the port function on firewalls. This makes it too restrictive and could cause issues.
 
 To allow all established traffic out of a network
 * `set firewall name <zone2-to-zone1> rule 1 action accept`
