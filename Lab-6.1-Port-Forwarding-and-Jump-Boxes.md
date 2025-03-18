@@ -11,6 +11,7 @@
 ![image](https://github.com/user-attachments/assets/b7dac68d-6819-4b65-b714-c6202660eba9)
 
 ## Deliverable 5
+![image](https://github.com/user-attachments/assets/e57fc4cc-15c6-4704-9752-f0058a84126d)
 
 ## Deliverable 6
 Port forwarding: 
