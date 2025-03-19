@@ -26,5 +26,5 @@ Welcome to the SEC350_TechJournal!
 * [Lab 6.1 Port Forwarding and Jump Boxes](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes)
 
 ## Week 7
-* [Assessment Prep Submit] 
-* [Assessment Prep Notes]
+* [Assessment Prep Submit](https://github.com/samvaudo/SEC350_TechJournal/wiki/Assessment-Prep-Submit)
+* [Assessment Prep Notes](https://github.com/samvaudo/SEC350_TechJournal/wiki/Assessment-Prep-Notes)
