@@ -14,6 +14,7 @@ Requirements:
 Steps:
 
 Edge:
+* Follow the installs for [THIS CONFIG](https://github.com/samvaudo/SEC350_TechJournal/blob/main/fw01.config.week7.txt) , making sure that DMZ, LAN, and WAN are configured properly before following
 
 
 Traveler:
@@ -25,9 +26,28 @@ Nginx and DHCP:
 * Install Wazuh agent software via Jump (Acting as Wazuh) Dashboard > Agents > Add Agent
 
 Nginx: 
+* Run `sudo apt update` & `sudo apt install nginx`
+* 
+* Create a custom HTML website in `var/www/html`
+
+DHCP:
 * Run `sudo apt install isc-dhcp-server`
 * In the `/etc/default/isc-dhcp-server`, add the main ethernet port to `INTERFACESv4`
+* Conf file is located at `etc/dhcp/dhcpd.conf`. Use the following template (Sample addresses provided):
+```
+default-lease-time 600;
+max-lease-time 7200;
+option subnet-mask 255.255.255.0;
+option broadcast-address 192.168.1.255;
+option routers 192.168.1.254;
+option domain-name-servers 192.168.1.1, 192.168.1.2;
+option domain-name "mydomain.example";
 
+subnet 192.168.1.0 netmask 255.255.255.0 {
+range 192.168.1.10 192.168.1.100;
+range 192.168.1.150 192.168.1.200;
+} 
+```
 
 
 
