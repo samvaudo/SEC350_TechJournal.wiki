@@ -1,5 +1,5 @@
 ## Networking image
-![SEC350 Networking](https://github.com/user-attachments/assets/68fddacf-7379-46d1-8f15-ff2a49610e1e)
+![SEC350 Networking](https://docs.google.com/drawings/d/e/2PACX-1vRBF-IPma6W1civwEwGCezI6rs6K74GusInS15wDZ4uCD1JcyKTTEw9a51MJK0gD4Hi7n6T29bKCs3F/pub?w=960&h=720)
 
 ## fw01,edge01
 * WAN/24: 10.0.17.145
