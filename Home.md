@@ -1,4 +1,5 @@
 Welcome to the SEC350_TechJournal!
+
 [IP Assignments](https://github.com/samvaudo/SEC350_TechJournal/wiki/IP-Asssignments)
 
 
