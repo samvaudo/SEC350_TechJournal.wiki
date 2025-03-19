@@ -48,8 +48,7 @@ range 192.168.1.10 192.168.1.100;
 range 192.168.1.150 192.168.1.200;
 } 
 ```
-
-
-
 When installing wazuh agent, nginx software, and dhcp install, open the firewall with:
 * `set firewall <name> rule 999 action accept` TEMPORARY
+
+Go through each requirements one by one, and if one fails, check the firewall, then the system itself for any connection based errors. For install based errors, just check the system.
