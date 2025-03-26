@@ -66,5 +66,6 @@ Provide a link to your edge01 configuration on github.
 
 Your firewall will be evaluated for correctness and thoroughness. Your firewall should be formatted as plaintext using the vyos configuration routine shown below. This is the only github requirement.
 
+[Here is the config](https://github.com/samvaudo/SEC350_TechJournal/blob/main/assessment-edge01-config.txt)
 
 
