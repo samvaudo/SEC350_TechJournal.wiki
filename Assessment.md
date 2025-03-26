@@ -8,6 +8,8 @@ Nginx: Screenshot showing the current user's group (id command) and a successful
 
 Screenshot demonstrating port forwarding from 10.0.17.XX to nginx from traveler similar to the one below. Also show that your system is named appropriately and that you have a named user.
 
+![image](https://github.com/user-attachments/assets/bd421324-9078-44ad-a19a-660375d5674a)
+
 ## Deliverable 3. 
 
 Screenshot on wazuh that shows an invalid ssh user attempting to login to nginx similar to the one above.
