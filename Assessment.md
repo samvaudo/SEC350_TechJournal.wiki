@@ -52,11 +52,13 @@ Demonstrate that you can functionally ssh into jump using an RSA keypair.
 
 Note, the passwordless functionality is not heavily weighted.
 
-
+![image](https://github.com/user-attachments/assets/3c077db9-8ca0-4a25-90b3-69a168afb7a5)
 
 ## Deliverable 9. 
 
 Demonstrate that wks01 can browse to nginx. Provide a screenshot similar to the one below.
+
+![image](https://github.com/user-attachments/assets/4ec1c10c-851a-4b8d-a75c-0873818afa83)
 
 ## Deliverable 10. 
 
