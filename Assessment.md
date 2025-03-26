@@ -2,6 +2,8 @@
 
 Nginx: Screenshot showing the current user's group (id command) and a successful ping from nginx to champlain.edu
 
+![image](https://github.com/user-attachments/assets/6098f8c9-4141-4c76-81c3-045406a9342b)
+
 ## Deliverable 2. 
 
 Screenshot demonstrating port forwarding from 10.0.17.XX to nginx from traveler similar to the one below. Also show that your system is named appropriately and that you have a named user.
