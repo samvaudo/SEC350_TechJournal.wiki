@@ -14,13 +14,19 @@ Screenshot demonstrating port forwarding from 10.0.17.XX to nginx from traveler 
 
 Screenshot on wazuh that shows an invalid ssh user attempting to login to nginx similar to the one above.
 
+![image](https://github.com/user-attachments/assets/954a3281-df33-46f0-a18a-b08b351e402b)
+
 ## Deliverable 4.
 
 Screenshot from mgmt01 that shows a ssh session to nginx.
 
+![image](https://github.com/user-attachments/assets/ef9f47f1-3bd2-4cf4-b667-0170cc6b283a)
+
 ## Deliverable 5. 
 
 Provide a screenshot showing a DMZ-to-WAN drop message where the protocol is TCP, DPT=443 and the Destination is the IP associated with champlain.edu
+
+![image](https://github.com/user-attachments/assets/c93e3239-7d6b-483c-b64c-6b57bfca9df0)
 
 ## Deliverable 6. 
 
