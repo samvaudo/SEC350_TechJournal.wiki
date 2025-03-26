@@ -28,3 +28,7 @@ Welcome to the SEC350_TechJournal!
 ## Week 7
 * [Assessment Prep Submit](https://github.com/samvaudo/SEC350_TechJournal/wiki/Assessment-Prep-Submit)
 * [Assessment Prep Notes](https://github.com/samvaudo/SEC350_TechJournal/wiki/Assessment-Prep-Notes)
+
+## Week 8
+
+* [Assessment](https://github.com/samvaudo/SEC350_TechJournal/wiki/Assessment)
