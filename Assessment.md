@@ -38,15 +38,21 @@ Run the following test on wks01:
 
 Provide a screenshot similar to the one below that shows your DHCP server information similar to the screenshot below.
 
+![image](https://github.com/user-attachments/assets/64dd8465-ba9d-4388-9626-d5542f661ae8)
+
 ## Deliverable 7. 
 
 On wazuh, display an agent based security event for dhcp. You should repeat the invalid user test.
+
+![image](https://github.com/user-attachments/assets/29720854-2124-494d-b105-aeef018c6341)
 
 ## Deliverable 8. 
 
 Demonstrate that you can functionally ssh into jump using an RSA keypair.
 
 Note, the passwordless functionality is not heavily weighted.
+
+
 
 ## Deliverable 9. 
 
