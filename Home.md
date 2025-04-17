@@ -32,3 +32,6 @@ Welcome to the SEC350_TechJournal!
 ## Week 8
 
 * [Assessment](https://github.com/samvaudo/SEC350_TechJournal/wiki/Assessment)
+
+## Week 9
+* [Project 2](https://github.com/samvaudo/SEC350_TechJournal/wiki/Project-2)
