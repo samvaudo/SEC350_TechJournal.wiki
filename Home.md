@@ -35,3 +35,6 @@ Welcome to the SEC350_TechJournal!
 
 ## Week 9
 * [Project 2](https://github.com/samvaudo/SEC350_TechJournal/wiki/Project-2)
+
+## Week 10
+8 [Lab 10.1 ‐ Wazuh ‐ Windows Logging](https://github.com/samvaudo/SEC350_TechJournal/wiki/Lab-10.1-%E2%80%90--Wazuh-%E2%80%90-Windows-Logging)
