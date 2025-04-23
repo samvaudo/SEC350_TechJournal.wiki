@@ -52,6 +52,7 @@ set firewall name MGMT-to-LAN rule 30 source port 53,88,135,137-138,389,445,464,
 This enables outgoing communication ports used with Windows AD
 
 We used the following installation guide for AD service installation to set up a forest.
+
 [https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-)
 
 Confirm the domain addition by opening this window below:
